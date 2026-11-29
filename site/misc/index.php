@@ -53,52 +53,54 @@ include('../includes/assets.php');
     </section>
     <hr>
     <section class="main-section">
-        <h2>Kheel Mouse Cursors</h2>
-        <div class="cursor-showcase-block">
-            <figure class="cursor-showcase">
-                <img src="/images/cursors/arrow48.png" alt="arrow 48px">
-                <img src="/images/cursors/working48.png" alt="working 48px">
-                <img src="/images/cursors/busy48.png" alt="busy 48px">
-                <figcaption>Left-to-right:<br>Normal Select<br>Working in Background<br>Busy</figcaption>
-            </figure>
-        </div>
-        <p>
-            "Kheel" is the name of a custom set of mouse cursors I've slowly been designing. This project is far from finished,
-            but the core of it is more or less done and available for review.
-        </p>
-        <p>
-            <span class="blink">&gt;</span>
-            <a href="/misc/kheel/">View Project</a>
-        </p>
-    </section>
-    <hr>
-    <section class="main-section">
-        <h2>Distributed Computing on eWaste</h2>
-        <div class="float-image-block-s">
-            <?php renderExpandableImage(
-                '../images/folding-at-home-400wu.jpg',
-                'Folding@Home certificate showing that I have completed 400 work units',
-                '')
-            ?>
-        </div>
-        <p>
-            <a href="https://foldingathome.org/" target="_blank">Folding@home</a> is a distributed computing project wherein
-            volunteers donate compute to perform protein folding simulations. The results of these simulations are used to develop
-            new therapeutics for a variety of diseases including certain cancers. Anyone can participate by allowing the F@H client
-            to run on their PC or laptop when not otherwise in use.
-        </p>
-        <p>
-            I have instead opted for a different approach. As someone who does metal and eWaste recycling as a hobby, I often find
-            myself in the possession of older (and often damaged) desktops and laptops with little to no value as personal
-            computers. Instead of sending these devices to the scrapyard, I give the functional ones a second life in my F@H cluster.
-        </p>
-        <p>
-            These machines are far from energy efficient, but their CPUs (and sometimes GPUs) can still do meaningful work for the
-            good of humanity. The machines in my cluster run F@H 24/7 until the day they die or when they are no longer able to
-            complete work units within their assigned deadlines. At which point, functional components like RAM, CPUs, GPUs, HDDs
-            and SSDs are pulled for use in other machines. And the broken/unusable components are taken to the scrapyard where they
-            are broken down to be used in the next generation of electronics.
-        </p>
+        <h2>Other Projects</h2>
+        <section>
+            <h3>Kheel Mouse Cursors</h3>
+            <div class="cursor-showcase-block">
+                <figure class="cursor-showcase">
+                    <img src="/images/cursors/arrow48.png" alt="arrow 48px">
+                    <img src="/images/cursors/working48.png" alt="working 48px">
+                    <img src="/images/cursors/busy48.png" alt="busy 48px">
+                    <figcaption>Left-to-right:<br>Normal Select<br>Working in Background<br>Busy</figcaption>
+                </figure>
+            </div>
+            <p>
+                "Kheel" is the name of a custom set of mouse cursors I've slowly been designing. This project is far from finished,
+                but the core of it is more or less done and available for review.
+            </p>
+            <p class="indent-1">
+                <span class="blink">&gt;</span>
+                <a href="/misc/kheel/">View Project</a>
+            </p>
+        </section>
+        <section>
+            <h3>Distributed Computing on eWaste</h3>
+            <div class="float-image-block-m">
+                <?php renderExpandableImage(
+                    '../images/folding-at-home-400wu.jpg',
+                    'Folding@Home certificate showing that I have completed 400 work units',
+                    '')
+                ?>
+            </div>
+            <p>
+                <a href="https://foldingathome.org/" target="_blank">Folding@home</a> is a distributed computing project wherein
+                volunteers donate compute to perform protein folding simulations. The results of these simulations are used to develop
+                new therapeutics for a variety of diseases including certain cancers. Anyone can participate by allowing the F@H client
+                to run on their PC or laptop when not otherwise in use.
+            </p>
+            <p>
+                I have instead opted for a different approach. As someone who does metal and eWaste recycling as a hobby, I often find
+                myself in the possession of older (and often damaged) desktops and laptops with little to no value as personal
+                computers. Instead of sending these devices to the scrapyard, I give the functional ones a second life in my F@H cluster.
+            </p>
+            <p>
+                These machines are far from energy efficient, but their CPUs (and sometimes GPUs) can still do meaningful work for the
+                good of humanity. The machines in my cluster run F@H 24/7 until the day they die or when they are no longer able to
+                complete work units within their assigned deadlines. At which point, functional components like RAM, CPUs, GPUs, HDDs
+                and SSDs are pulled for use in other machines. And the broken/unusable components are taken to the scrapyard where they
+                are broken down to be used in the next generation of electronics.
+            </p>
+        </section>
     </section>
     <hr>
     <section class="main-section">

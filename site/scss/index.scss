@@ -99,6 +99,10 @@ hr {
 	border-top: 2px dashed var(--text-orange);
 }
 
+section {
+	clear: both;
+}
+
 a {
 	&:link, &:visited {
 		@include crt-text-green();
