@@ -146,7 +146,6 @@ endif; ?>
 <main id="main-content" tabindex="-1">
     <section class="main-section">
         <h2>Photo Gallery</h2>
-        <?php renderPhotoGallery(array_slice($photos, $start, $imagesPerPage), 4) ?>
         <?php if ($page == 404):?>
             <section style="display: flex; flex-direction: column; align-items: center">
                 <p>Congrats! You found a secret page.</p>
@@ -164,6 +163,9 @@ endif; ?>
                 <p><strong>404</strong></p>
                 <p>wrong, try again</p>
             </section>
+        <?php else:?>
+            <p>A collection of images from my history with ARGs, puzzles, and all things related.</p>
+            <?php renderPhotoGallery(array_slice($photos, $start, $imagesPerPage), 4) ?>
         <?php endif;?>
         <div class="pagination">
             <button <?= ($page <= 1) ? "disabled" : ""?> class="" type="button" onclick="decreasePage(<?= $page ?>)">&lt;</button>
