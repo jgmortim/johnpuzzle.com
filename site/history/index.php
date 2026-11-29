@@ -25,7 +25,7 @@ include('../includes/assets.php');
 </nav>
 <main id="main-content" tabindex="-1">
     <section class="main-section">
-        <h2>0 // Puzzle Solver</h2>
+        <h2><span class="flavor-text-desktop-only">0 // </span>Puzzle Solver</h2>
         <div class="float-image-block-s">
             <?php renderExpandableImage(
                     '../images/gallery/cicada-detroit-win.webp',
@@ -62,7 +62,7 @@ include('../includes/assets.php');
     </section>
     <hr>
     <section class="main-section">
-        <h2>1 // Puzzle Maker</h2>
+        <h2><span class="flavor-text-desktop-only">1 // </span>Puzzle Maker</h2>
         <p>
             After winning <i>Cicada Detroit</i>, I was recruited to the team at <a href="https://arghouse.com/" target="_blank">ARGHouse</a> — the company behind
             it. Thus beginning my professional career in ARGs as both a puzzle designer and software engineer. The first project I worked on was the 2025

@@ -24,7 +24,7 @@ include('./includes/blogs.php');
     </nav>
 	<main id="main-content" tabindex="-1">
         <section class="main-section">
-            <h2>0 // WELCOME</h2>
+            <h2><span class="flavor-text-desktop-only">0 // </span>WELCOME</h2>
             <p>My name is John, I'm a puzzle maker and software engineer, and this is my personal website.</p>
             <p>
                 I design and build interactive web infrastructure and puzzle systems at <a href="https://arghouse.com/" target="_blank">ARGHouse</a>,
@@ -39,8 +39,8 @@ include('./includes/blogs.php');
         <hr>
         <section class="main-section">
             <?php $blog = latestBlog(); ?>
-            <h2>1 // LATEST BLOG POST</h2>
-            <h3><?= $blog["title"] ?></h3>
+            <h2><span class="flavor-text-desktop-only">1 // </span>LATEST BLOG POST</h2>
+            <h3><span class="flavor-text-desktop-only">1.0 // </span><?= $blog["title"] ?></h3>
             <p>Published: <?= $blog["published"] ?></p>
             <p>
                 <?= $blog["summary"] ?>
@@ -56,13 +56,13 @@ include('./includes/blogs.php');
         </section>
         <hr>
         <section class="main-section">
-            <h2>2 // SOFTWARE PROJECTS</h2>
-            <h3>2.0 // Mornary</h3>
-            <div class="project-container">
-                <div class="project-img">
+            <h2><span class="flavor-text-desktop-only">2 // </span>SOFTWARE PROJECTS</h2>
+            <h3><span class="flavor-text-desktop-only">2.0 // </span>Mornary</h3>
+            <div class="software-project-container">
+                <div class="software-project-img">
                     <img src="images/mornary-icon.webp" alt="Mornay app icon and logo"/>
                 </div>
-                <div class="project-description">
+                <div class="software-project-description">
                     <p>Page: <a href="https://mornary.com/" target="_blank">mornary.com</a></p>
                     <p>
                         Mornary is an application I am building to explore generative steganography. It converts binary data into Morse code that decodes to
@@ -71,12 +71,12 @@ include('./includes/blogs.php');
                     </p>
                 </div>
             </div>
-            <h3>2.1 // Codon64</h3>
-            <div class="project-container">
-                <div class="project-img">
+            <h3><span class="flavor-text-desktop-only">2.1 // </span>Codon64</h3>
+            <div class="software-project-container">
+                <div class="software-project-img">
                     <img src="images/codon64-icon.svg" alt="Codon64 logo"/>
                 </div>
-                <div class="project-description">
+                <div class="software-project-description">
                     <p>Page: <a href="https://codon64.com/" target="_blank">codon64.com</a></p>
                     <p>
                         Codon64 is a novelty encryption algorithm I created which uses DNA nucleotides (A, G, C, and T) as the only characters of the ciphertext.
@@ -87,9 +87,9 @@ include('./includes/blogs.php');
         </section>
         <hr>
         <section class="main-section">
-            <h2>3 // ARG Walkthroughs</h2>
+            <h2><span class="flavor-text-desktop-only">3 // </span> ARG Walkthroughs</h2>
             <section>
-                <h3>3.0 // Cicada Detroit</h3>
+                <h3><span class="flavor-text-desktop-only">3.0 // </span> Cicada Detroit</h3>
                 <p>
                     <span class="no-wrap">Videos: 18</span> &nbsp; <span class="no-wrap">Runtime: 5h 01m 20s</span>
                 </p>
@@ -105,7 +105,7 @@ include('./includes/blogs.php');
                 </p>
             </section>
             <section>
-                <h3>3.1 // QLEDecode</h3>
+                <h3><span class="flavor-text-desktop-only">3.1 // </span> QLEDecode</h3>
                 <p>
                     <span class="no-wrap">Videos: 4</span> &nbsp; <span class="no-wrap">Runtime: 1h 16m 48s</span>
                 </p>

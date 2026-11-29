@@ -29,7 +29,7 @@ include('../../includes/assets.php');
         <p><span class="no-wrap">Published: 2026-08-30</span> &nbsp; <span class="no-wrap">Updated: 2026-08-30</span></p>
         <hr>
         <section class="main-section">
-            <h2>0 // Overview</h2>
+            <h2><span class="flavor-text-desktop-only">0 // </span>Overview</h2>
             <p>
                 A spectrogram is a visual representation of the spectrum of frequencies of a signal over time. Spectrograms, especially in audio signals,
                 are an extremely common technique used in ARGs and puzzle hunts. They are so common that, on their own, they present virtually no challenge
@@ -46,8 +46,8 @@ include('../../includes/assets.php');
         </section>
         <hr>
         <section class="main-section">
-            <h2>1 // Moving Away From Pure Text</h2>
-            <h3>1.1 // Images</h3>
+            <h2><span class="flavor-text-desktop-only">1 // </span>Moving Away From Pure Text</h2>
+            <h3><span class="flavor-text-desktop-only">1.0 // </span>Images</h3>
             <p>
                 For a bit more visual flair, in <a href="https://findbuzzy.com/listenwithyourheartyouwillunderstand-h9syb532/" target="_blank">Puzzle 22</a>
                 of the <a href="https://findbuzzy.com/" target="_blank">Find Buzzy ARG</a>, I created a .wav file with an image-based spectrogram. The image then
@@ -65,7 +65,7 @@ include('../../includes/assets.php');
                 But we are not limited to just images containing ciphers; the sky really is the limit here. A spectrogram could contain an image of a rebus, or some
                 other type of visual riddle. And you can mix and match puzzle delivery techniques to add additional variety.
             </p>
-            <h3>1.2 // Barcodes</h3>
+            <h3><span class="flavor-text-desktop-only">1.1 // </span>Barcodes</h3>
             <p>
                 In <a href="https://findbuzzy.com/listenwithyourheartyouwillunderstand-h9syb532/" target="_blank">Puzzle 10</a> of the
                 <a href="https://findbuzzy.com/" target="_blank">Find Buzzy ARG</a>, I designed a .wav file for which the spectrogram displayed a standard Code 128
@@ -85,8 +85,8 @@ include('../../includes/assets.php');
         </section>
         <hr>
         <section class="main-section">
-            <h2>2 // Track Mixing</h2>
-            <h3>2.1 // First Iteration</h3>
+            <h2><span class="flavor-text-desktop-only">2 // </span>Track Mixing</h2>
+            <h3><span class="flavor-text-desktop-only">2.0 // </span>First Iteration</h3>
             <p>
                 In Puzzle 12 of the 2025 <a href="https://www.cicadadetroit.com/xixmas" target="_blank">XIXMAS ARG</a>, I wanted to create an audio file that had to
                 be manipulated before the spectrogram would reveal its message. What I came up with was a stereo track called
@@ -110,7 +110,7 @@ include('../../includes/assets.php');
                 There is a downside to this technique, however. Some online spectrogram viewing websites automatically mix the audio down to mono before rendering
                 the spectrogram. Giving players the answer without them even knowing that mixing was required.
             </p>
-            <h3>2.2 // Second Iteration</h3>
+            <h3><span class="flavor-text-desktop-only">2.1 // </span>Second Iteration</h3>
             <div class="float-image-block-s">
                 <?php renderExpandableImage(
                     '../../images/blogs/spectrograms/perception.webp',
@@ -143,7 +143,7 @@ include('../../includes/assets.php');
         </section>
         <hr>
         <section class="main-section">
-            <h2>3 // Physical Media</h2>
+            <h2><span class="flavor-text-desktop-only">3 // </span>Physical Media</h2>
             <div class="float-image-block-s">
                 <?php renderExpandableImage(
                     '../../images/blogs/buzzy/buzzy-22-cassettes.webp',

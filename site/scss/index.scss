@@ -201,13 +201,13 @@ blockquote + p {
 	gap: 1rem;
 }
 
-.project-container {
+.software-project-container {
 	display: flex;
 	flex-direction: row;
 	gap: 1rem;
 }
 
-.project-img {
+.software-project-img {
 	align-content: center;
 	align-items: center;
 
@@ -217,8 +217,9 @@ blockquote + p {
 	}
 }
 
-.project-description {
+.software-project-description {
 	flex-grow: 2;
+	margin-top: -1rem;
 }
 
 #breadcrumbs {
@@ -408,7 +409,7 @@ blockquote + p {
 	}
 }
 
-/* Responsive Styles */
+/* Medium Screen */
 
 @media screen and (max-width: 750px) {
 	body {
@@ -420,8 +421,16 @@ blockquote + p {
 		padding-left: 2vw;
 	}
 
-	h1, h2 {
+	h2 {
 		text-align: center;
+	}
+
+	.flavor-text-desktop-only {
+		display: none;
+	}
+
+	.software-project-container {
+		flex-direction: row-reverse;
 	}
 
 	/* Site header styles */
@@ -455,10 +464,9 @@ blockquote + p {
 	}
 }
 
+/* Small Screen */
+
 @media screen and (max-width: 500px) {
-	.project-container {
-		flex-direction: row-reverse;
-	}
 
 	/* Site footer styles */
 
@@ -473,8 +481,15 @@ blockquote + p {
 	}
 }
 
-/* Change the site navigation to staggered grid on narrow screens */
+/* XSmall Screen */
+
 @media screen and (max-width: 400px) {
+
+	h3 {
+		text-align: center;
+	}
+
+	/* Change the site navigation to staggered grid on narrow screens */
 	#site-nav-option-row {
 		display: grid;
 		grid-template-columns: repeat(6, 1fr);
@@ -488,5 +503,20 @@ blockquote + p {
 		&:nth-child(3) { grid-row: 1; grid-column: 3 / 5; }
 		&:nth-child(4) { grid-row: 2; grid-column: 4 / 6; }
 		&:nth-child(5) { grid-row: 1; grid-column: 5 / 7; }
+	}
+
+	.software-project-container {
+		flex-direction: column;
+
+	}
+
+	.software-project-img {
+		margin-right: auto;
+		margin-left: auto;
+
+		img {
+			min-width: 60px;
+			max-width: 60px;
+		}
 	}
 }
