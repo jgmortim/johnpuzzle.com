@@ -1,6 +1,7 @@
 <?php
 include('../includes/header.php');
 include('../includes/footer.php');
+include('../includes/images.php');
 include('../includes/assets.php');
 ?>
 <!DOCTYPE html>
@@ -8,7 +9,7 @@ include('../includes/assets.php');
 <head>
     <title>John Puzzle - Misc</title>
     <meta charset="UTF-8">
-    <meta name="keywords" content="John Puzzle, Misc, Secret, Cursors">
+    <meta name="keywords" content="John Puzzle, Misc, Secret, Cursors, Folding@Home, eWaste, distributed computing">
     <meta name="description" content="Misc content">
     <meta name="author" content="John Mortimore">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -68,6 +69,35 @@ include('../includes/assets.php');
         <p>
             <span class="blink">&gt;</span>
             <a href="/misc/kheel/">View Project</a>
+        </p>
+    </section>
+    <hr>
+    <section class="main-section">
+        <h2>Distributed Computing on eWaste</h2>
+        <div class="float-image-block-s">
+            <?php renderExpandableImage(
+                '../images/folding-at-home-400wu.jpg',
+                'Folding@Home certificate showing that I have completed 400 work units',
+                '')
+            ?>
+        </div>
+        <p>
+            <a href="https://foldingathome.org/" target="_blank">Folding@home</a> is a distributed computing project wherein
+            volunteers donate compute to perform protein folding simulations. The results of these simulations are used to develop
+            new therapeutics for a variety of diseases including certain cancers. Anyone can participate by allowing the F@H client
+            to run on their PC or laptop when not otherwise in use.
+        </p>
+        <p>
+            I have instead opted for a different approach. As someone who does metal and eWaste recycling as a hobby, I often find
+            myself in the possession of older (and often damaged) desktops and laptops with little to no value as personal
+            computers. Instead of sending these devices to the scrapyard, I give the functional ones a second life in my F@H cluster.
+        </p>
+        <p>
+            These machines are far from energy efficient, but their CPUs (and sometimes GPUs) can still do meaningful work for the
+            good of humanity. The machines in my cluster run F@H 24/7 until the day they die or when they are no longer able to
+            complete work units within their assigned deadlines. At which point, functional components like RAM, CPUs, GPUs, HDDs
+            and SSDs are pulled for use in other machines. And the broken/unusable components are taken to the scrapyard where they
+            are broken down to be used in the next generation of electronics.
         </p>
     </section>
     <hr>
