@@ -33,7 +33,7 @@ include('../../includes/assets.php');
     <section class="main-section">
         <h2>Web Content Accessibility Guidelines (WCAG) 2.2 Conformance</h2>
         <p>
-            See <a href="/about/accessibility/wcag/">WCAG 2.2</a> for conformance claims and tracking.
+            See the <a href="/about/accessibility/wcag/">WCAG 2.2 page</a> for conformance claims and tracking.
         </p>
     </section>
     <hr>
@@ -50,6 +50,15 @@ include('../../includes/assets.php');
             limit would be lower, but these pages can contain an image or two. And for pages that are primarily focused on image,
             audio, or video media, the limit is 5mb. Which is to say that each page can be loaded by your browser with 5mb or less
             of data transfer.
+        </p>
+    </section>
+    <hr>
+    <section class="main-section">
+        <h2>Keyboard-only Navigation</h2>
+        <p>
+            You don't need a mouse to use this website. Every single page, button, and link are keyboard accessible. However, there
+            are a few hidden pages on this site. You may not be able to find those without a mouse or touch display, but all of the
+            primary content is fully traversable with a keyboard alone.
         </p>
     </section>
 </main>
