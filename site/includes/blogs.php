@@ -1,6 +1,16 @@
 <?php
 $blogs = [
     [
+        'title' => 'Kerning Cipher Puzzle Highlight',
+        'published' => '2026-12-27',
+        'modified' => '',
+        'link' => '/blog/kerning-cipher/',
+        'summary' => 'Kerning is the process of the adjusting the spacing between characters in a font. When done poorly, 
+            adjacent letters can appear to merge and, in some case, appear as a different character entirely. For example, if the r
+            and n in "morn" are too close together, the word could be read as "mom" instead. Or the word "kerning" can turn into 
+            "keming". This article highlights my use of kerning as a puzzle mechanic.'
+    ],
+    [
         'title' => 'Index Color Case Study',
         'published' => '2026-11-23',
         'modified' => '',

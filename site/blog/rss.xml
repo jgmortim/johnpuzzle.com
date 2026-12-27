@@ -13,6 +13,18 @@
         </image>
 
         <item>
+            <title>Kerning Cipher Puzzle Highlight</title>
+            <link>https://johnpuzzle.com/blog/kerning-cipher/</link>
+            <pubDate>2026-12-27</pubDate>
+            <description>
+                Kerning is the process of the adjusting the spacing between characters in a font. When done poorly, adjacent letters
+                can appear to merge and, in some case, appear as a different character entirely. For example, if the r and n in
+                "morn" are too close together, the word could be read as "mom" instead. Or the word "kerning" can turn into "keming".
+                This article highlights my use of kerning as a puzzle mechanic.
+                [continue reading in article...]
+            </description>
+        </item>
+        <item>
             <title>Index Color Case Study</title>
             <link>https://johnpuzzle.com/blog/index-color/</link>
             <pubDate>2026-11-23</pubDate>

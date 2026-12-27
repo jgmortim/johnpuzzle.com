@@ -18,7 +18,7 @@
     </url>
     <url>
         <loc>https://johnpuzzle.com/blog/</loc>
-        <lastmod>2026-11-23</lastmod>
+        <lastmod>2026-12-27</lastmod>
         <priority>0.8000</priority>
     </url>
     <url>
@@ -30,6 +30,11 @@
         <loc>https://johnpuzzle.com/misc/</loc>
         <lastmod>2026-11-29</lastmod>
         <priority>0.8000</priority>
+    </url>
+    <url>
+        <loc>https://johnpuzzle.com/blog/kerning-cipher/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <priority>0.5000</priority>
     </url>
     <url>
         <loc>https://johnpuzzle.com/blog/index-color/</loc>
