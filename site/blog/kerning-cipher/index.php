@@ -31,8 +31,8 @@ include('../../includes/assets.php');
         <section class="main-section">
             <h2>Overview</h2>
             <p>
-                Kerning is the process of the adjusting the spacing between characters in a font. When done poorly, adjacent letters
-                can appear to merge and, in some case, appear as a different character entirely. For example, if the r and n in
+                Kerning is the process of adjusting the spacing between characters in a font. When done poorly, adjacent letters
+                can appear to merge and, in some cases, appear as a different character entirely. For example, if the r and n in
                 "morn" are too close together, the word could be read as "mom" instead. Or the word "kerning" can turn into "keming".
                 This article highlights my use of kerning as a puzzle mechanic.
             </p>
