@@ -109,7 +109,7 @@ $photos = [
             of the cipher wheel:
         </p>
         <div>
-            <blockquote cite="https://www.imdb.com/title/tt2664374/quotes/?item=qt7160739">
+            <blockquote>
                 <p>
                     Seven fires; left to right<br>
                     special order you must light<br>
