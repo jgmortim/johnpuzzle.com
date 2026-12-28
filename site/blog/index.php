@@ -24,6 +24,21 @@ include('../includes/blogs.php');
     <a href="/">Home</a> > Blog
 </nav>
 <main id="main-content" tabindex="-1">
+    <section class="main-section">
+        <h2>Blog</h2>
+        <p>
+            Welcome to my blog. I write about my work and experiences in the puzzle space. I publish an article roughly once per
+            month. The three main types of article I write are:
+        </p>
+        <ul>
+            <li><em>Case Study</em> - These articles detail my exploration of a particular puzzle mechanism or medium. These articles
+                may be expanded in the future if I find more interesting ways to use the mechanism/medium.
+            </li>
+            <li><em>Project Highlight</em> - These articles highlight my work on a single project</li>
+            <li><em>Puzzle Highlight</em> - These articles focus on a single puzzle. Similar to the case studies, but with only one puzzle being discussed.</li>
+        </ul>
+    </section>
+    <hr>
     <?php renderBlogs(); ?>
 </main>
 <?php renderFooter(); ?>
