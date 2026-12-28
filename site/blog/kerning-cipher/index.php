@@ -48,7 +48,7 @@ include('../../includes/assets.php');
                 ?>
             </div>
             <p>
-                The kerning puzzle I devised was based on, and built on top of, a puzzle I designed for the previous years' XIXMAS
+                The kerning puzzle I devised was based on, and built on top of, a puzzle I designed for the previous year's XIXMAS
                 Challenge. In 2025, the second XIXMAS puzzle featured an ASCII art snowflake with a cipher text worked in. The
                 filename was "rotational-symmetry.gif" which was a hint at the cipher used on the text. Snowflakes have 6-fold
                 rotational symmetry. Hence, ROT-6 being the cipher. Decoding the ROT-6, and extracting it from the snowflake
