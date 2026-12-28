@@ -81,7 +81,7 @@ include('../includes/assets.php');
                 </tr>
                 <tr>
                     <td rowspan="2">2025</td>
-                    <td><span class="tooltip-dotted" title="Cicada Detroit">CD</span>: <a href="https://www.cicadadetroit.com/xixmas" target="_blank">XIXMAS</a></td>
+                    <td><span class="tooltip-dotted" title="Cicada Detroit">CD</span>: <a href="https://www.cicadadetroit.com/xixmas" target="_blank">XIXMAS 2025</a></td>
                     <td>Puzzle design</td>
                 </tr>
                 <tr>
@@ -123,7 +123,11 @@ include('../includes/assets.php');
                 </tr>
                 <tr>
                     <td><span class="tooltip-dotted" title="Cicada Challenge">CC</span>: <a href="https://www.cicadachallenge.com/vault/" target="_blank">Community Days</a></td>
-                    <td>Project Coordinator</td>
+                    <td>Project coordinator</td>
+                </tr>
+                <tr>
+                    <td><span class="tooltip-dotted" title="Cicada Challenge">CC</span>: <a href="https://www.cicadachallenge.com/vault/" target="_blank">XIXMAS 2026</a></td>
+                    <td>Puzzle design</td>
                 </tr>
             </table>
         </div>
