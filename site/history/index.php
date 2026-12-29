@@ -89,7 +89,7 @@ include('../includes/assets.php');
                     <td>Puzzle design</td>
                 </tr>
                 <tr>
-                    <td rowspan="9">2026</td>
+                    <td rowspan="10">2026</td>
                     <td><a href="https://celloperations.com/" target="_blank">Cell Operations</a></td>
                     <td>Web infrastructure, puzzle consultation</td>
                 </tr>
