@@ -54,12 +54,32 @@ include('../../includes/assets.php');
     </section>
     <hr>
     <section class="main-section">
-        <h2>Keyboard-only Navigation</h2>
+        <h2>Input Agnostic</h2>
         <p>
-            You don't need a mouse to use this website. Every single page, button, and link are keyboard accessible. However, there
-            are a few hidden pages on this site. You may not be able to find those without a mouse or touch display, but all of the
-            primary content is fully traversable with a keyboard alone.
+            You don't need a mouse to use this website. Every single page, button, and link is keyboard accessible. Likewise, you can
+            also navigate with just a mouse, or just a touch display. You are free to use whichever input devices you want, but
+            you'll never be required to use more than one.
         </p>
+        <p>
+            However, there are a few hidden pages on this site. And exceptions apply to those. You may not be able to find all of
+            those with each input device.
+        </p>
+    </section>
+    <hr>
+    <section class="main-section">
+        <h2>Clean URL<span style="text-transform: lowercase">s</span> and Permalinks</h2>
+        <p>
+            URLs are a type of UI. Which is why this website makes use of short, consistent, human-readable URLs. They also don't
+            change. There's nothing worse than a deadlink. So I've made a commitment to ensure that the URLs used on johnpuzzle.com
+            are permanent. If a page ever needs to be moved to a new URL, the original URL will be maintained as a redirect.
+        </p>
+        <p>
+            Further Reading:
+        </p>
+        <ul>
+            <li>Berners-Lee, Tim (1998). <a href="https://www.w3.org/Provider/Style/URI.html" target="_blank">"Cool URIs don't change"</a>. <i>w3.org</i>.</li>
+            <li>Jakob, Nielsen (20 March 1999). <a href="https://www.nngroup.com/articles/url-as-ui/" target="_blank">"URL as UI"</a>. <i>nngroup.com</i>.</li>
+        </ul>
     </section>
 </main>
 <?php renderFooter(); ?>
