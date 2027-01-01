@@ -12,7 +12,7 @@ function renderFooter(): void
             <a href="/about/accessibility/">Accessibility</a>
             <a href="/about/ai/">Made Without AI</a>
         </nav>
-        <p>&copy;&nbsp;2026&nbsp;John&nbsp;Mortimore. <wbr>All&nbsp;Rights&nbsp;Reserved.</p>
+        <p>&copy;&nbsp;2026-2027&nbsp;John&nbsp;Mortimore. <wbr>All&nbsp;Rights&nbsp;Reserved.</p>
         <a href="https://notbyai.fyi" target="_blank">
             <img src="/images/Created-By-a-Human-Not-By-AI-Badge-black.svg" fetchpriority="low" alt="Written by a Human, Not by AI">
         </a>
