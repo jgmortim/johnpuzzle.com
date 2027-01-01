@@ -129,6 +129,11 @@ include('../includes/assets.php');
                     <td><span class="tooltip-dotted" title="Cicada Challenge">CC</span>: <a href="https://www.cicadachallenge.com/vault/" target="_blank">XIXMAS 2026</a></td>
                     <td>Puzzle design</td>
                 </tr>
+                <tr>
+                    <td rowspan="1">2027</td>
+                    <td><a href="https://www.sparrowslockpicks.com/blogs/news/r-a-t-games" target="_blank">ARGHouse x Sparrows Lock Picks: RAT Games</a></td>
+                    <td>Project lead, puzzle design, illustrator</td>
+                </tr>
             </table>
         </div>
     </section>
